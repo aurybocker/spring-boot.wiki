@@ -6,3 +6,5 @@ The system primarily supports Automated Credit Dispute Verification (ACDV) and A
 **ACDVs initiated by a CRA** on behalf of a consumer are routed to the appropriate Data Furnisher based on the CRA and subscriber code affiliations indicated by the DF. The ACDV is returned to the initiating CRA with updated information (if any) relating to the consumer’s credit history. If an account is modified or deleted, Carbon Copies are sent to each CRA with whom the DF has a reporting relationship.
  
 AUDs are initiated by the DF to request out-of-cycle credit history updates. The system is used to create the AUD and route it to the appropriate CRA(s) based on Subscriber Codes specified by the DF in the AUD record. The e-OSCAR AUD process is intended to provide the CRA with a correction to a consumer's file for consideration outside of the regular activity reporting cycle process. e-OSCAR may not be used to add or create a record on a consumer's file or as substitute for "in-cycle" reporting to the CRAs. 
+
+<table></table>
