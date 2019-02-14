@@ -14,9 +14,9 @@ To test the process we need to follow a set of well defined steps
 
 `si=TC|CL & ac=22 & d1=053 & iv=P & dv=U & d2=013 => U, 999, 576, 535,607`
 
-** Setp 2.** Create the case and move it to investigate status.
+**Setp 2.** Create the case and move it to investigate status.
 
-** Setp 3.** Prepare the file for eOscar process by running the script 
+**Setp 3.** Prepare the file for eOscar process by running the script 
 
 `/app/util/scripts/eos_img_spool.sh RQST`
 
