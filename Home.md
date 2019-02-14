@@ -20,3 +20,7 @@ To test the process we need to follow a set of well defined steps
 
 `/app/util/scripts/eos_img_spool.sh RQST`
 
+**Step 4.** The case status in the DB will be changed from N to B in invstatrec table and the outbound file is created at /app/att/data/outbound
+
+**Step 5.** 
+
