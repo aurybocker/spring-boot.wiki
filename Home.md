@@ -20,7 +20,12 @@ To test the process we need to follow a set of well defined steps
 
 `/app/util/scripts/eos_img_spool.sh RQST`
 
-**Step 4.** The case status in the DB will be changed from N to B in invstatrec table and the outbound file is created at /app/att/data/outbound
+**Step 4.** The case status in the DB will be changed from N to B in invstatrec table and the outbound file is created at 
+`/app/att/data/outbound`
 
-**Step 5.** 
+**Step 5.** Mock the response file at `/app/att/data/inbound`
+**Step 6.** Run `/app/att/app/eo_resph EQFAX` to process the file, create the translate file and insert records in resp_msg table.
+**Step 7.** Check the results in the console and if no errors are reported proceed to Step 8.
+**Step 8.** Run /app/att/app/eo_verify –eoscar 1 EQFAX
+**Step 9.** We should wait until the case be processed (a process take the Step 8 outcome and proceed update ACIS DB) and the cases is moved to status **F**, once the case has F status we might check CCMS the final part of the rule: `U, 999, 576, 535,607`.
 
