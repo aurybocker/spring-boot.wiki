@@ -7,7 +7,9 @@ The system primarily supports Automated Credit Dispute Verification (ACDV) and A
  
 AUDs are initiated by the DF to request out-of-cycle credit history updates. The system is used to create the AUD and route it to the appropriate CRA(s) based on Subscriber Codes specified by the DF in the AUD record. The e-OSCAR AUD process is intended to provide the CRA with a correction to a consumer's file for consideration outside of the regular activity reporting cycle process. e-OSCAR may not be used to add or create a record on a consumer's file or as substitute for "in-cycle" reporting to the CRAs. 
 ## The test process
+
 To test the process we need to follow a set of well defined steps
+
 **Step 1.**Select a rule to test**. All the process start by picking up a rule o set of rule that will be use to generate a set of outcomes and execute perl scripts in UNIX environment. At this moment we have like 1100 rules. An example of a rule is shown below.
 
 `si=TC|CL & ac=22 & d1=053 & iv=P & dv=U & d2=013 => U, 999, 576, 535,607`
