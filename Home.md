@@ -10,13 +10,13 @@ AUDs are initiated by the DF to request out-of-cycle credit history updates. The
 
 To test the process we need to follow a set of well defined steps
 
-**Step 1. Select a rule to test**. All the process start by picking up a rule o set of rule that will be use to generate a set of outcomes and execute perl scripts in UNIX environment. At this moment we have like 1100 rules. An example of a rule is shown below.
+**Step 1.** Select a rule to test. All the process start by picking up a rule o set of rule that will be use to generate a set of outcomes and execute perl scripts in UNIX environment. At this moment we have like 1100 rules. An example of a rule is shown below.
 
 `si=TC|CL & ac=22 & d1=053 & iv=P & dv=U & d2=013 => U, 999, 576, 535,607`
 
-** Setp 2. Create the case and move it to investigate status.
+** Setp 2.** Create the case and move it to investigate status.
 
-** Setp 3. Prepare the file for eOscar process by running the script 
+** Setp 3.** Prepare the file for eOscar process by running the script 
 
 `/app/util/scripts/eos_img_spool.sh RQST`
 
